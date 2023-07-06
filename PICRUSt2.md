@@ -1,4 +1,4 @@
-# Instalación PICRUSt2 paso a paso
+# Instalación paso a paso
 
 **Instalar Miniconda3**
 
