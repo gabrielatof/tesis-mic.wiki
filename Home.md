@@ -1,1 +1,1 @@
-Welcome to the tesis-mic wiki!
+En este apartado se encuentran tutoriales paso a paso de ciertos procesos utilizados para la realización de esta tesis. 
